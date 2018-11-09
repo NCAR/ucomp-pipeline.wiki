@@ -15,8 +15,8 @@ There are three users of the code in the pipeline:
 
 A few basic principles to make using the pipeline code easier for each of the three users:
 
-1. The calculations performed by the pipeline will be done by a set of simple (all input through arguments) routines. These routines will take only simple arrays and scalar parameters.
-2. The higher-level routines, which will be passed the `run` object and use file objects to cache information about a given file, are only used by the pipeline itself, not ad hoc analysis users or the unit tests.
+1. The calculations performed by the pipeline will be done by a set of simple (all input through arguments) routines. These routines will take only simple arrays and scalar parameters. They will return error codes and status, not log messages directly.
+2. The higher-level routines, which will be passed the `run` object and use file objects to cache information about a given file, are only used by the pipeline itself, not ad hoc analysis users or the unit tests. These routines will send messages to the output log.
 
 
 ### Data
