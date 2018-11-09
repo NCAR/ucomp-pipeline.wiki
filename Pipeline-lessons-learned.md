@@ -27,6 +27,8 @@ A few basic principles to make using the pipeline code easier for each of the th
 
 ### Testing
 
+1. A better testing plan is needed. We should be able to *quickly* determine the functionality of the low-level routines has not been broken by changes.
+
 
 ### Config file
 
@@ -52,16 +54,28 @@ A few basic principles to make using the pipeline code easier for each of the th
 3. Each log message should be stamped with a date/time, level (critical, error, warning, informational, and debug), and routine it came from.
 4. When filtered at the informational level, the logs should give a fairly concise summary of what the pipeline did.
 5. When filtered at the warning level, the logs should list the problems the pipeline encountered in the data.
-6. Critical and error log messages require the pipeline to be fixed to handle some unexpected input.
+6. Critical and error log messages require the pipeline to be fixed to handle some unexpected input. They should stop the pipeline run immediately.
 7. Warning messages should be minimal, so as not to overwhelm. If a particular warning occurs many times, it should be counted and only the summary set to warning (demote the individual warning messages to debug level).
 
 
-### A run object
+### Abstractions
 
 An object representing a run of the pipeline is useful. It is responsible for:
 
 1. knowing the parameters of the run, i.e., the information available from the config file and the epochs file
 2. doing setup for the run, i.e., setups the logs, creating directories, etc.
+
+An object representing a file will be useful. It is responsible for:
+
+1. being able to retrieve any information about the file, i.e., data or metadata
+2. caching metadata that is frequently needed
+
+An object representing a date/time will be useful. It is responsible for:
+
+1. parsing a given string into a date/time object
+2. returning a string with a given format for a date/time object
+3. doing arithmetic, such as adding/subtracting a time interval, comparing two date/times, etc.
+4. convert to another date/time representation such as Julian date, epoch time, etc.
 
 
 ### Anti-patterns
