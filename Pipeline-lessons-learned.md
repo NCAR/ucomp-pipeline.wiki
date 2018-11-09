@@ -21,8 +21,9 @@ A few basic principles to make using the pipeline code easier for each of the th
 
 ### Data
 
-1. Do not change anything in the raw directory. Changing the raw directory means that raw data must be copied to run the pipeline, such as with the KCor pipeline. Locks and listings of previously processed files can be kept in the `process` directory. This allows the pipeline to run without creating a copy of the raw data, including allowing two instances of the pipeline to run on the same raw directory at the same time.
+1. Do not change anything in the raw directory. Changing the raw directory means that raw data must be copied to run the pipeline, such as with the KCor pipeline. Locks and listings of previously processed files can be kept in the `process` directory. This allows the pipeline to run without creating a copy of the raw data, even including two instances of the pipeline to run on the same raw directory at the same time.
 2. Keep all FITS keyword names, value specification, and comments in a template file. There will be separate files for primary header vs extension headers for each type of file written in the pipeline.
+
 
 ### Testing
 
@@ -32,7 +33,7 @@ A few basic principles to make using the pipeline code easier for each of the th
 1. A config file is useful for specifying all the options required to run.
 2. The default for each option will be what is used in production.
 3. The production config file will be fairly short, only specifying paths.
-4. Other runs' config file will just specify what is different.
+4. Other runs' config file will just specify those same paths and any options that are different from the production.
 5. There will be a section on each processing step with constants, options, locations, and diagnostics for that step.
 6. The format of the config files (type and default value of each option) will be defined by a specification file. There will be a verification step before the run starts that verifies the config file against the specification file.
 
