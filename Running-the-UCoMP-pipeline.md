@@ -1,8 +1,3 @@
-## Configuration file
-
-The UCoMP pipeline uses a configuration file to specify how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. You always need a configuration file for running the pipeline. The configuration filename should be named `ucomp.FLAGS.cfg` and placed in the `config` directory of the installed pipeline. See `config/ucomp.spec.cfg` in the UCoMP pipeline repository for the definition of each possible option. You must change at least the paths in the configuration file in order to run the pipeline.
-
-
 ## Building and installing the pipeline
 
 ### Requirements
@@ -18,11 +13,24 @@ To configure the KCor pipeline for your system, do the following from the top-le
 
     mkdir build
     cmake \
-      -DCMAKE_INSTALL_PREFIX:PATH=~/software/kcor-pipeline \
+      -DCMAKE_INSTALL_PREFIX:PATH=~/software/ucomp-pipeline \
       -DIDL_ROOT_DIR:PATH=/opt/share/idl8.5/idl85 \
     ..
 
 There are example configuration scripts, `linux_configure.sh` and `mac_configure.sh`, in the pipeline source code.
+
+
+### Build and install
+
+Next, run:
+
+    cd build
+    make install
+
+
+## Configuration file
+
+The UCoMP pipeline uses a configuration file to specify how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. You always need a configuration file for running the pipeline. The configuration filename should be named `ucomp.FLAGS.cfg` and placed in the `config` directory of the installed pipeline. See `config/ucomp.spec.cfg` in the UCoMP pipeline repository for the definition of each possible option. You must change at least the paths in the configuration file in order to run the pipeline.
 
 
 ## Running the pipeline
