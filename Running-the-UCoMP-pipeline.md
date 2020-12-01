@@ -30,3 +30,19 @@ To run the calibration for a day, or range of days, do something like the follow
     $ ucomp cal -f reprocess 20180702
 
 where `reprocess` is the "FLAGS" portion of a configuration filename to be used for the run.
+
+
+### Other actions
+
+The `ucomp` command can do other tasks as well, with these other sub-commands:
+
+- `list` to list the running UCoMP processes
+- `validate` to validate previously processed dates
+- `log` to display, and optionally filter, log output
+- `end-of-day` (or `eod`) to run end-of-day pipeline
+- `realtime` (or `rt`) to run realtime pipeline
+- `calibration` (or `cal`) to create a calibration
+- `reprocess` to reprocess date(s)
+- `script` to run a given script on days
+- `archive` to archive files to HPSS
+- `simulate` to simulate realtime processing
