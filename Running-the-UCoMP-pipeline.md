@@ -18,7 +18,7 @@ To run the pipeline for a day, or range of days, do something like the following
 
 where `latest` is the "FLAGS" portion of a configuration filename to be used for the run, i.e., the configuration file is named "ucomp.latest.cfg". To run the pipeline for multiple days, use "-" (for a range with the start date inclusive and the end date exclusive) and "," to combine dates, like:
 
-    $ ucomp reprocess -f reprocess 20180601-20180701,20180704
+    $ ucomp reprocess -f latest 20180601-20180701,20180704
 
 which runs the pipeline for all of June 2018 plus 20180704 (but *not* 20180701).
 
@@ -27,7 +27,7 @@ which runs the pipeline for all of June 2018 plus 20180704 (but *not* 20180701).
 
 To run the calibration for a day, or range of days, do something like the following:
 
-    $ ucomp cal -f reprocess 20180702
+    $ ucomp cal -f latest 20180702
 
 where `reprocess` is the "FLAGS" portion of a configuration filename to be used for the run.
 
