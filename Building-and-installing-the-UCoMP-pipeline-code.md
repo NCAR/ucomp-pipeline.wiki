@@ -1,5 +1,3 @@
-## Building and installing the pipeline
-
 ### Requirements
 
 * IDL 8.2.3 or later
