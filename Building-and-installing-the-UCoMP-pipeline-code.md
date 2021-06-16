@@ -17,7 +17,7 @@ To configure the UCoMP pipeline for your system, do the following from the top-l
 
 There is an example configuration script, `linux_configure`, in the pipeline source code which you can use to configure `ucomp-pipeline`.
 
-You must have a Python 3 installation in your UNIX `PATH`. Add `/home/mgalloy/anaconda3/bin` to your `PATH` if you don't already have a Python 3. 
+You must have a Python 3 installation in your UNIX `PATH`. Add `/home/mgalloy/anaconda3/bin` to your `PATH` if you don't already have a Python 3.
 
 
 ### Build and install
@@ -26,3 +26,5 @@ Next, run:
 
     cd build
     make install
+
+This will create the `ucomp` script in `~/software/ucomp-pipline/bin` that your can run. Put this directory in your `PATH` if you want to be able to run it regularly.
