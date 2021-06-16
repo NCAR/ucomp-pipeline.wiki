@@ -7,15 +7,17 @@
 
 ### Configuring your system
 
-To configure the KCor pipeline for your system, do the following from the top-level of the pipeline source code (change the location of your IDL installation and the location where you want the pipeline to be installed to your needs):
+To configure the UCoMP pipeline for your system, do the following from the top-level of the pipeline source code (change the location of your IDL installation and the location where you want the pipeline to be installed to your needs):
 
     mkdir build
-    cmake \
+    /home/mgalloy/software/bin/cmake/cmake \
       -DCMAKE_INSTALL_PREFIX:PATH=~/software/ucomp-pipeline \
       -DIDL_ROOT_DIR:PATH=/opt/share/idl8.5/idl85 \
     ..
 
-There are example configuration scripts, `linux_configure.sh` and `mac_configure.sh`, in the pipeline source code.
+There is an example configuration script, `linux_configure`, in the pipeline source code which you can use to configure `ucomp-pipeline`.
+
+You must have a Python 3 installation in your UNIX `PATH`. Add `/home/mgalloy/anaconda3/bin` to your `PATH` if you don't already have a Python 3. 
 
 
 ### Build and install
