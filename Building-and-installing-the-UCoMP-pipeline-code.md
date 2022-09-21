@@ -9,7 +9,7 @@
 
 Checkout the ucomp-pipeline code with:
 
-  https://github.com/NCAR/ucomp-pipeline.git
+  git clone https://github.com/NCAR/ucomp-pipeline.git
 
 ### Configuring your system
 
