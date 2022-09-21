@@ -23,8 +23,6 @@ Otherwise, you can do the following from the top-level of the pipeline source co
       -DIDL_ROOT_DIR:PATH=/opt/share/idl8.5/idl85 \
     ..
 
-You must have a Python 3 installation in your UNIX `PATH`. Add `/home/mgalloy/anaconda3/bin` to your `PATH` if you don't already have a Python 3.
-
 
 ### Build and install
 
