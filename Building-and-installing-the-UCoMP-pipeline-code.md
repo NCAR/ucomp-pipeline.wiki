@@ -5,6 +5,12 @@
 * MySQL developer installation (installed on mahi, ask CSMT if you need it installed somewhere else)
 * Python 3 or later (use `/home/mgalloy/anaconda3/bin/python` or get your own Anaconda installation)
 
+## Get the ucomp-pipeline code
+
+Checkout the ucomp-pipeline code with:
+
+  https://github.com/NCAR/ucomp-pipeline.git
+
 ### Configuring your system
 
 To configure the UCoMP pipeline for your system, do the following from the top-level of the pipeline source code (change the location of your IDL installation and the location where you want the pipeline to be installed to your needs):
