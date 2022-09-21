@@ -31,4 +31,4 @@ Next, run:
     cd build
     make install
 
-This will create the `ucomp` script in `~/software/ucomp-pipline/bin` that your can run. Put this directory in your `PATH` if you want to be able to run it regularly.
+This will create the `ucomp` script in `~/software/ucomp-pipline/bin` that you can run. Put this directory in your `PATH` if you want to be able to run it regularly.
