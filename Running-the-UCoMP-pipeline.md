@@ -13,7 +13,7 @@ At HAO, to get started quickly, copy my `ucomp.template.cfg` in my ucomp-pipelin
     [display]
     mask               : NO
 
-It only needs to set the `SUFFIX` that is used to mark the output directories, indicate that it is inheriting form the `ucomp.templatee.cfg` file, and then the actually changing option, `mask`.
+It only needs to set the `SUFFIX` that is used to mark the output directories, indicate that it is inheriting form the `ucomp.templatee.cfg` file, and then modify any option it is actually changing, here `mask`.
 
 ### Running the pipeline
 
