@@ -2,6 +2,18 @@
 
 You always need a configuration file for running the pipeline. The configuration file specifies how the pipeline should be run, i.e., to specify paths, which actions to perform, etc. The configuration filename should be named `ucomp.FLAGS.cfg` and placed in the `config` directory of the installed pipeline. See `config/ucomp.spec.cfg` in the UCoMP pipeline repository for the definition of each possible option. You must change at least the paths in the configuration file in order to run the pipeline.
 
+At HAO, to get started quickly, copy my `ucomp.template.cfg` in my ucomp-pipeline `config/` directory and modify the email address to your own. Then you can write your own config files that inherit from that config file, changing only what is necessary for the run. For example, the below is a config file that doesn't mask any of the GIF images it produces:
+
+    [DEFAULT]
+    suffix             : nomask
+
+    [config]
+    inherit            : ucomp.template.cfg
+
+    [display]
+    mask               : NO
+
+It only needs to set the `SUFFIX` that is used to mark the output directories, indicate that it is inheriting form the `ucomp.templatee.cfg` file, and then the actually changing option, `mask`.
 
 ### Running the pipeline
 
