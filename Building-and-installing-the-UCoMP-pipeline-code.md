@@ -13,7 +13,9 @@ Checkout the ucomp-pipeline code with:
 
 ### Configuring your system
 
-To configure the UCoMP pipeline for your system (if you are at HAO), you can use the example configuration script, `linux_configure`, in the pipeline source code.
+To configure the UCoMP pipeline for your system (if you are at HAO), you can use the example configuration script, `linux_configure`, in the pipeline source code:
+
+    ./linux_configure
 
 Otherwise, you can do the following from the top-level of the pipeline source code (change the location of your IDL installation and the location where you want the pipeline to be installed to your needs):
 
