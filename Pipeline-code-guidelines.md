@@ -9,12 +9,12 @@
 
 There are four users of the code in the pipeline:
 
-1. the pipeline itself
+1. the full pipeline when run to process a day's data
 2. ad hoc analysis users
 3. the unit tests
 4. regression/integration tests
 
-A few basic principles to make using the pipeline code easier for each of the three users:
+A few basic principles to make using the pipeline code easier for each of the four users:
 
 1. The calculations performed by the pipeline will be done by a set of simple (all input through arguments) routines. These routines will take only simple arrays and scalar parameters. They will return error codes and status, not log messages directly.
 2. The higher-level routines, which will be passed the `run` object and use file objects to cache information about a given file, are only used by the pipeline itself, not ad hoc analysis users or the unit tests. These routines will send messages to the output log.
@@ -23,7 +23,7 @@ A few basic principles to make using the pipeline code easier for each of the th
 
 ### Data
 
-1. Do not change anything in the raw directory. Changing the raw directory means that raw data must be copied to a new location in order to run the pipeline, such as with the KCor pipeline. Locks and listings of previously processed files can be kept in the `process` directory. This allows the pipeline to run without creating a copy of the raw data, even including two instances of the pipeline running on the same raw directory at the same time.
+1. **Do not change anything in the raw directory.** Changing the raw directory means that raw data must be copied to a new location in order to run the pipeline, such as with the KCor pipeline. Locks and listings of previously processed files can be kept in the `process` directory. This allows the pipeline to run without creating a copy of the raw data, even including two instances of the pipeline running on the same raw directory at the same time.
 2. Keep all FITS keyword names, value specifications, and comments in a template file. There will be separate files for primary header vs extension headers for each type of file written in the pipeline.
 
 
