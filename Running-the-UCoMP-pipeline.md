@@ -41,7 +41,7 @@ To run the calibration for a day, or range of days, do something like the follow
 
     $ ucomp cal -f latest 20180702
 
-where `reprocess` is the "FLAGS" portion of a configuration filename to be used for the run.
+where `latest` is the "FLAGS" portion of a configuration filename to be used for the run.
 
 
 ### Other actions
