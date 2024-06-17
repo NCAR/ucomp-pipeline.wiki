@@ -1,4 +1,4 @@
-# 20220202.213127.ucomp.1074.l2.fts
+# 20220202.213127.ucomp.1074.l2.fts -
 
 Extension: 0 \
 SIMPLE  =                    T / image conforms to FITS standard                \
