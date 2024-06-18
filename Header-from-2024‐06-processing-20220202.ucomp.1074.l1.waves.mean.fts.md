@@ -1,6 +1,8 @@
 # 20220202.ucomp.1074.l1.waves.mean.fts
 
 Extension: 0 \
+
+```
 SIMPLE  =                    T / image conforms to FITS standard                \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    0 / number of axes                                 \
@@ -203,7 +205,11 @@ HISTORY   - polarimetric correction                                             
 HISTORY   - correct for sky transmission                                        \
 HISTORY   - update FITS keywords                                                \
 END  \
+```
+
 Extension: 1 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    3 / number of axes                                 \
@@ -236,7 +242,11 @@ RCAMMED =                      / median value in test annulus in RCAM           
 TCAMMED =                      / median value in test annulus in TCAM           \
 SKYTRANS=                1.000 / sky transmission correction normalized to gain \
 END  \
+```
+
 Extension: 2 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    3 / number of axes                                 \
@@ -269,7 +279,11 @@ RCAMMED =                      / median value in test annulus in RCAM           
 TCAMMED =                      / median value in test annulus in TCAM           \
 SKYTRANS=                0.999 / sky transmission correction normalized to gain \
 END  \
+```
+
 Extension: 3 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    3 / number of axes                                 \
@@ -302,7 +316,11 @@ RCAMMED =                      / median value in test annulus in RCAM           
 TCAMMED =                      / median value in test annulus in TCAM           \
 SKYTRANS=                0.999 / sky transmission correction normalized to gain \
 END  \
+```
+
 Extension: 4 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    2 / number of axes                                 \
@@ -331,7 +349,11 @@ MFLTEXT2= '54,59   '           / 20220202.ucomp.1074.flat.fts ext, wt 0.01      
 FLATDN  =               290.82 / median DN value of the dark-corrected flat used\
 SKYTRANS=                1.000 / sky transmission correction normalized to gain \
 END  \
+```
+
 Extension: 5 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    2 / number of axes                                 \
@@ -360,7 +382,11 @@ MFLTEXT2= '55,60   '           / 20220202.ucomp.1074.flat.fts ext, wt 0.01      
 FLATDN  =               298.08 / median DN value of the dark-corrected flat used\
 SKYTRANS=                0.999 / sky transmission correction normalized to gain \
 END  \
+```
+
 Extension: 6 \
+
+```
 XTENSION= 'IMAGE   '           / extension type                                 \
 BITPIX  =                  -32 / bits per data value                            \
 NAXIS   =                    2 / number of axes                                 \
@@ -389,3 +415,4 @@ MFLTEXT2= '56,61   '           / 20220202.ucomp.1074.flat.fts ext, wt 0.01      
 FLATDN  =               301.79 / median DN value of the dark-corrected flat used\
 SKYTRANS=                0.999 / sky transmission correction normalized to gain \
 END  \
+```
